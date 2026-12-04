@@ -3,7 +3,7 @@
 
 const CLOUDINARY_BASE = "https://res.cloudinary.com/dkokeszcd/image/upload";
 
-export const SITE_URL = "https://www.tucarropropiove.com";
+export const SITE_URL = "https://www.tucarropropio.com";
 
 export const SEO_IMAGE = `${CLOUDINARY_BASE}/v1707453262/portada-seo-static_dkqvwv.png`;
 

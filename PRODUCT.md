@@ -31,7 +31,7 @@ Two claims another Caracas dealership could not truthfully copy together:
 - WhatsApp is the primary conversion channel for both flows (wa.link deep links).
 - Inventory is managed in MongoDB (brands, models, locations) and rendered server-side; images are hosted on Cloudinary.
 - The audience operates in Venezuela's car market; prices and availability change frequently, so freshness of listings matters.
-- Production domain: www.tucarropropiove.com; traffic measured with Google Analytics.
+- Production domain: www.tucarropropio.com; traffic measured with Google Analytics.
 
 ## Capabilities and Constraints
 
@@ -48,13 +48,13 @@ Explicitly undecided / not confirmed product facts — future work must NOT stat
 
 - Name: **Tu Carro Propio** (short form TCP).
 - Language: Spanish (Venezuela) for all user-facing copy.
-- Domain: tucarropropiove.com.
+- Domain: tucarropropio.com.
 
 ## Evidence on Hand
 
 - Real, structured inventory data (MongoDB collections: brands, models, locations, vehicles).
 - Existing Cloudinary image library for vehicles and marketing assets.
-- Live production site at www.tucarropropiove.com.
+- Live production site at www.tucarropropio.com.
 
 Absences future work must not fabricate: customer testimonials, reviews, awards, sales volume figures, years-in-business claims, financing or warranty terms.
 
